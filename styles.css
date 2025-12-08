@@ -1,10 +1,4 @@
-.container {
-  max-width: 420px;
-  margin: 0;
-  justify-content: center;
-  align-items: center;
-  background-color: aqua;
-}
+
 
 :root {
   /* Backgrounds */
@@ -31,3 +25,59 @@
   --accent-blue: #5A91F2;
 }
 
+.container {
+  max-width: 420px;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  padding: 0.5rem;
+}
+
+.parent {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+grid-template-rows: repeat(3, 1fr);
+grid-column-gap: 10px;
+grid-row-gap: 10px;
+}
+
+.div1 { 
+    grid-area: 1 / 1 / 2 / 3; 
+    background-color: red;
+}
+.div2 { 
+    grid-area: 2 / 1 / 3 / 2; 
+        background-color: blue;
+
+}
+.div3 { 
+    grid-area: 2 / 2 / 3 / 3;
+        background-color: yellow;
+ 
+}
+.div4 { 
+    grid-area: 3 / 1 / 4 / 2; 
+        background-color: green;
+
+}
+.div5 { 
+    grid-area: 3 / 2 / 4 / 3;
+        background-color: burlywood;
+
+ }
+
+/* forecast */ 
+
+.parentForecast {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: 1fr;
+grid-column-gap: 10px;
+grid-row-gap: 10px;
+}
+
+.divForecast1 { grid-area: 1 / 1 / 2 / 2; background-color: rgb(162, 0, 255); }
+.divForecast2 { grid-area: 1 / 2 / 2 / 3; background-color: chocolate;}
+.divForecast3 { grid-area: 1 / 3 / 2 / 4; background-color: crimson;}
+.divForecast4 { grid-area: 1 / 4 / 2 / 5; background-color: fuchsia;}
