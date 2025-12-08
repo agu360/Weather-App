@@ -33,14 +33,14 @@ fetch('./apiweather.json')
 // MAIN COMPONENT 
 
  function mainComponent (temp,condition,city,date,icon){
-    const contenedor = document.getElementById('parent')
+    const contenedor = document.getElementById('principalParent')
     console.log('es un div dos')
     
-    contenedor.innerHTML = ` <div class="div1">
-            <h3>${temp}</h3>
-            <p>${condition}</p>
-            <p>${city}</p>
-            <span>${date}</span>
+    contenedor.innerHTML = ` <div class="divOne">
+            <h3>${temp}°C</h3>
+            <p class="condition">${condition}</p>
+            <p class="city">${city}</p>
+            <span class="date">${date}</span>
             <img src="${icon}" alt="">
         </div>`
 
